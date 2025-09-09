@@ -1,0 +1,2 @@
+- [ ] Modify app/(tabs)/index.tsx to support multiple emojis
+- [ ] Modify components/EmojiList.tsx to not close modal on select
